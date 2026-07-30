@@ -67,5 +67,4 @@ def check_news():
         print("ℹ️ 최근 1시간 내 새로운 축산/방역 뉴스가 없습니다.")
 
 if __name__ == "__main__":
-    send_discord_msg("🔔 방역 뉴스 봇 테스트 메시지입니다! 웹훅 연결 성공!")
     check_news()
