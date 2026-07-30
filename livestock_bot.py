@@ -6,7 +6,7 @@ import requests
 # ==========================================
 # 1. 방역/축산 전용 웹훅 URL 적용 완료!
 # ==========================================
-DISCORD_WEBHOOK_URL = "Https://discord.com/api/webhooks/1532230916632608779/MXKoVg1senUaX1WNo1RgWCmBaFeigb6H4vXuGheBhVPyRxcQ3SRo62mU2vzpFMor1_7y"
+DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1532230916632608779/MXKoVg1senUaX1WNo1RgWCmBaFeigb6H4vXuGheBhVPyRxcQ3SRo62mU2vzpFMor1_7y"
 
 # 방역 및 축산 관련 키워드 목록
 KEYWORDS = [
